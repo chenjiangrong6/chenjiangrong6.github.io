@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陈 · AI Lab</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#3fb950;--gold:#d29922}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+  main{max-width:760px;margin:0 auto;padding:56px 20px 72px}
+  .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;color:var(--muted);font-size:13px}
+  h1{font-size:42px;margin:18px 0 6px;letter-spacing:.5px} h1 .dot{color:var(--accent)}
+  .sub{color:var(--muted);font-size:17px;margin:0 0 36px}
+  h2{font-size:20px;margin:40px 0 14px} h2::before{content:"▸ ";color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card b{display:block;font-size:16px;margin-bottom:6px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .chips span{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;margin:0 8px 8px 0;font-size:14px}
+  .chips .done{border-color:var(--accent);color:var(--accent)}
+  .chips .next{color:var(--gold);border-color:var(--gold)}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">学生 · 足球 · 科技 · AI</span>
+  <h1>陈的 AI Lab<span class="dot">.</span></h1>
+  <p class="sub">一边复习高中化学，一边学着用 AI 和 GitHub 把想法做成真东西。看新闻只看一手原文，足球和科技是本命。</p>
+
+  <h2>正在做的</h2>
+  <div class="grid">
+    <div class="card"><b>chen-ai-lab</b><p>我的 GitHub 仓库，放 AI 相关的 skill 和项目代码，刚起步。</p></div>
+    <div class="card"><b>每日新闻</b><p>自己维护的新闻简报：足球 + 科技为主，路透社、Nature 等一手来源，原文配中文翻译。</p></div>
+    <div class="card"><b>GitHub 星数排行榜</b><p>总榜前 50 加七个板块各前 30，每天核查星数，每个项目配中文说明书。</p></div>
+  </div>
+
+  <h2>化学复习进度</h2>
+  <div class="chips">
+    <span class="done">氧化还原 ✓</span><span class="done">钠 Na ✓</span>
+    <span class="done">氮 N ✓</span><span class="done">硅 Si ✓</span>
+    <span class="next">氯 Cl · 下一个</span><span>硫 S</span><span>铁 Fe</span>
+  </div>
+  <p style="color:var(--muted);font-size:14px">考点已打包成知识包，复习到新元素就往里补。</p>
+
+  <h2>找到我</h2>
+  <p>GitHub：<a href="https://github.com/chenjiangrong6">github.com/chenjiangrong6</a></p>
+
+  <footer>这个页面本身就是用 GitHub Pages 免费托管的——不用服务器，不用绑卡。© 陈</footer>
+</main>
+</body>
+</html>
